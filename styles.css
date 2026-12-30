@@ -1545,3 +1545,49 @@ dialog button {
   #preview:hover h4 { translate: 0 -6px; }
   #preview:hover .slide > a { translate: 0; background-size: 100% 2px; }
 }
+
+/* Mobile: overlay foto Blogs (seperti desktop) dan daftar Certifications */
+@media (max-width: 700px) {
+  .hero-shot > .ph { position: relative; height: 240px; }
+  .caption {
+    position: absolute;
+    padding: 56px 12px 4px;
+    background: linear-gradient(transparent, #e9ecf6 55%);
+  }
+
+  .cert-grid {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--lift);
+  }
+  .cert {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: start;
+    gap: 2px 14px;
+    padding: 16px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .cert + .cert { border-top: 1px solid var(--line); }
+  .cert:hover { transform: none; box-shadow: none; }
+  .cert:focus-visible { outline-offset: -3px; }
+  .cert-top { display: contents; }
+  .seal {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 36px;
+    height: 36px;
+    outline: 0;
+  }
+  .cert-issuer, .cert strong, .cert-more { grid-column: 2; }
+  .cert-issuer { font-size: .8rem; font-weight: 700; color: var(--slate); }
+  .cert strong { font-size: 1rem; }
+  .cert-more { margin-top: 4px; font-size: .8rem; color: var(--navy); }
+}
