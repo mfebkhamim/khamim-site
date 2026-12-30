@@ -1,1023 +1,495 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Mohammad Febryan Khamim - Portofolio</title>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="style.css"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Febryan Khamim - Portofolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-	<!-- ===== NAVBAR ===== -->
-	<nav class="navbar">
-	  <div class="nav-container">
-	    <!-- Logo / Nama -->
-	    <a href="#hero" class="nav-logo">mfkhamim.</a>
-
-	    <!-- Menu links -->
-	    <ul class="nav-menu">
-	      <li><a href="#about">About</a></li>
-	      <li><a href="#experience">Experience</a></li>
-	      <li><a href="#blogs">Blogs</a></li>
-	      <li><a href="#projects">Projects</a></li>
-	    </ul>
-
-	    <!-- Tombol hamburger untuk HP -->
-	    <button class="hamburger" id="hamburger">
-	      <span></span>
-	      <span></span>
-	      <span></span>
-	    </button>
-	  </div>
-	</nav>
-
-	<!-- Overlay untuk mobile nav -->
-	<div class="nav-overlay" id="navOverlay"></div>
-
-	<!-- ===== HERO SECTION ===== -->
-	<section id="hero" class="hero-section">
-	  <div class="hero-container">
-
-	    <!-- KOLOM KIRI: Teks -->
-	    <div class="hero-left">
-	      <p class="hero-greeting">Hola!</p>
-	      <h1 class="hero-name">M. Febryan Khamim</h1>
-	      <h2 class="hero-title">Data Analyst <span class="separator">|</span> AI Engineer</h2>
-	      <p class="hero-desc">
-	        I uncover hidden patterns from raw data and transform them into
-	        meaningful insights. Driven by my passion for Machine Learning,
-	        I am ready to create meaningful benefits for society!
-	      </p>
-	    </div>
-
-	    <!-- KOLOM KANAN: Foto + Tombol -->
-	    <div class="hero-right">
-	      <div class="hero-photo-wrapper">
-	        <div class="hero-photo-ring">
-	          <img
-	            src="Khamim.jpg"
-	            alt="Foto Mohammad Febryan Khamim"
-	            class="hero-photo"
-	          />
-	          <!-- Gradasi gelap di bawah foto -->
-	          <div class="hero-photo-overlay"></div>
-	        </div>
-	      </div>
-
-	      <!-- Tombol di bawah foto -->
-	      <div class="hero-buttons">
-	        <a href="#projects" class="btn btn-work">View My Work</a>
-	        <a href="Assets/CV.pdf" class="btn btn-cv" download>Download CV</a>
-	      </div>
-	    </div>
-
-	  </div>
-	</section>
-
-	<!-- ===== ABOUT SECTION ===== -->
-	<section id="about" class="about-section">
-	  <div class="about-container">
-
-	    <!-- Label kecil di atas -->
-	    <p class="about-label">Get to know:</p>
-	    <h2 class="about-heading">
-		  <span class="font-italic-yellow">About</span> Me
-		</h2>
-
-	    <!-- Garis dekoratif -->
-	    <div class="about-divider"></div>
-
-	    <!-- Paragraf utama -->
-	    <div class="about-content">
-	      <p class="about-text">
-	        I am a <span class="highlight">final-year Mathematics Undergraduate Student</span>
-	        at <span class="highlight">Institut Teknologi Sepuluh Nopember (ITS)</span>,
-	        with a GPA of <span class="highlight-stat">3.75 / 4.0</span>, navigating the
-	        intersection of data, logic, and real-world impact.
-	      </p>
-
-	      <p class="about-text">
-	        Proficient in analyzing data using <span class="highlight">Excel</span> and
-	        <span class="highlight">Python</span>, extracting valuable insights, and presenting
-	        them through interactive dashboards in <span class="highlight">Power BI</span>
-	        to communicate clarity and purpose.
-	      </p>
-
-	      <p class="about-text">
-	        Beyond analysis, I leverage Python to build
-	        <span class="highlight">Machine Learning models</span>, turning data into
-	        predictive intelligence that can create tangible value for society. Currently,
-	        I have completed <span class="highlight-stat">3+ Machine Learning projects</span>
-	        that focus on transforming data into predictive and meaningful solutions.
-	      </p>
-	    </div>
-
-	    <!-- Stat cards kecil -->
-	    <div class="about-stats">
-	      <div class="stat-card">
-	        <span class="stat-number">3.76</span>
-	        <span class="stat-label">GPA / 4.0</span>
-	      </div>
-	      <div class="stat-card">
-	        <span class="stat-number">3+</span>
-	        <span class="stat-label">ML Projects</span>
-	      </div>
-	      <div class="stat-card">
-	        <span class="stat-number">2+</span>
-	        <span class="stat-label">Years Teaching</span>
-	      </div>
-	      <div class="stat-card">
-	        <span class="stat-number">1000+</span>
-	        <span class="stat-label">Students Taught</span>
-	      </div>
-	    </div>
-
-	    <!-- Keywords -->
-	    <div class="about-keywords">
-	      <span class="keyword-tag">Machine Learning</span>
-	      <span class="keyword-tag">Data Analyst</span>	      
-	      <span class="keyword-tag">Python</span>
-	      <span class="keyword-tag">Power BI</span>
-	    </div>
-
-	  </div>
-	</section>
-
-	<section id="skills" class="skills-section">
-	    <div class="container">
-	        <h2 class="skills-heading">
-	            Skills & <span class="highlight-expertise">Expertise</span>
-	        </h2>
-
-	        <div class="skills-grid">
-	            <!-- Card 1: Data Analytics -->
-	            <div class="skill-card">
-	                <h3>Data Analytics</h3>
-	                <div class="skill-tags">
-	                    <span class="skill-badge">SQL Server</span>
-	                    <span class="skill-badge">Excel</span>
-	                    <span class="skill-badge">Python</span>
-	                    <span class="skill-badge">Power BI</span>
-	                    <span class="skill-badge">Spreadsheet</span>
-	                    <span class="skill-badge">Power Designer</span>
-	                </div>
-	            </div>
-
-	            <!-- Card 2: Creative Design -->
-	            <div class="skill-card">
-	                <h3>Creative Design</h3>
-	                <div class="skill-tags">
-	                    <span class="skill-badge">Figma</span>
-	                    <span class="skill-badge">CapCut</span>
-	                    <span class="skill-badge">Canva</span>
-	                </div>
-	            </div>
-
-	            <!-- Card 3: Media & Journalism -->
-	            <div class="skill-card">
-	                <h3>Media & Journalism</h3>
-	                <div class="skill-tags">
-	                    <span class="skill-badge">Content Writing</span>
-	                    <span class="skill-badge">Journalism</span>
-	                    <span class="skill-badge">Visual Documentation</span>
-	                    <span class="skill-badge">Reporting</span>
-	                    <span class="skill-badge">Editing</span>
-	                    <span class="skill-badge">Interview</span>
-	                    <span class="skill-badge">SEO</span>
-	                </div>
-	            </div>
-
-	            <!-- Card 4: Tools & Others -->
-	            <div class="skill-card">
-	                <h3>Tools & Others</h3>
-	                <div class="skill-tags">
-	                    <span class="skill-badge">Git</span>
-	                    <span class="skill-badge">Vercel</span>
-	                    <span class="skill-badge">LaTeX</span>
-	                    <span class="skill-badge">MatLab</span>
-	                    <span class="skill-badge">Java</span>
-	                </div>
-	            </div>
-	        </div>
-	    </div>
-	</section>
-
-	<!-- ===== EXPERIENCE SECTION ===== -->
-	<!-- Tambahkan di dalam <head>: -->
-	<!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet"> -->
-
-	<section id="experience" class="experience-section">
-	  <div class="experience-container">
-
-	    <!-- Judul Section -->
-	    <p class="exp-label">What I've Done</p>
-	    <h2 class="exp-heading">
-	      My <span class="font-italic-yellow">Experiences</span>
-	    </h2>
-	    <div class="exp-divider"></div>
-
-	    <!-- TAB NAVIGATION -->
-	    <div class="exp-tabs" role="tablist">
-	      <button class="exp-tab active" onclick="switchTab('international', this)" role="tab">
-	        🌏 International
-	      </button>
-	      <button class="exp-tab" onclick="switchTab('work', this)" role="tab">
-	        💼 Work
-	      </button>
-	      <button class="exp-tab" onclick="switchTab('organizational', this)" role="tab">
-	        🏛️ Organizational
-	      </button>
-	    </div>
-
-	    <!-- ===================== -->
-	    <!-- PANEL: INTERNATIONAL  -->
-	    <!-- ===================== -->
-	    <div id="panel-international" class="exp-panel active">
-
-	      <!-- Card 1 -->
-	      <div class="exp-card">
-	        <div class="exp-card-header">
-	          <div class="exp-card-left">
-	            <div class="exp-logo-wrapper">
-	              <!-- Ganti src dengan logo instansi -->
-	              <img src="Experience\SIT.png"
-	                   alt="Logo Program"
-	                   class="exp-logo" />
-	            </div>
-	            <div class="exp-title-block">
-	              <h3 class="exp-role">Exchange Student</h3>
-	              <p class="exp-org">
-	              	Global Project-based Learning (GPbL), Japan
-	              </p>
-	            </div>
-	          </div>
-	          <span class="exp-date">Sep 2025</span>
-	        </div>
-	        <div class="exp-divider-card"></div>
-	        <ul class="exp-bullets">
-	          <li>Participated in a short program exchange in Computer Science Department</li>
-	          <li>Collaborated with international teams on data science projects</li>
-	          <li>Presented research findings in front of 30+ international students</li>
-	        </ul>
-	      </div>
-
-	    </div><!-- /panel-international -->
-
-	    <!-- ================== -->
-	    <!-- PANEL: WORK        -->
-	    <!-- ================== -->
-	    <div id="panel-work" class="exp-panel">
-
-	      <!-- Card 1 -->
-	      <div class="exp-card">
-	        <div class="exp-card-header">
-	          <div class="exp-card-left">
-	            <div class="exp-logo-wrapper">
-	              <!-- Ganti dengan logo perusahaan -->
-	              <img src="Experience\ITS.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-	            </div>
-	            <div class="exp-title-block">
-	              <h3 class="exp-role">Lecturer Assistant</h3>
-	              <p class="exp-org">Sub-Directorate of Common Lectures Coordination (SKPB) ITS</p>
-	            </div>
-	          </div>
-	          <span class="exp-date">Aug 2023 - now</span>
-	        </div>
-	        <div class="exp-divider-card"></div>
-	        <ul class="exp-bullets">
-	        	<li>Assisted Calculus and Mathematics courses for undergraduate students</li>
-	        	<li>Teaching over 1.000 students for 2 years++</li>
-	        	<li>Discussing topics on linear functions, calculus, matrices, and many more</li>
-	        </ul>
-	      </div>
-
-	      <!-- Card 2 -->
-	      <div class="exp-card">
-	        <div class="exp-card-header">
-	          <div class="exp-card-left">
-	            <div class="exp-logo-wrapper">
-	              <img src="Experience\BPS.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-	            </div>
-	            <div class="exp-title-block">
-	              <h3 class="exp-role">Data Analyst Intern</h3>
-	              <p class="exp-org">Badan Pusat Statistik (BPS) Kota Blitar</p>
-	            </div>
-	          </div>
-	          <span class="exp-date">Jan 2025</span>
-	        </div>
-	        <div class="exp-divider-card"></div>
-	        <ul class="exp-bullets">
-	          <li>Collected agricultural production data through direct field surveys</li>
-	          <li>Performed data entry, validation, and management using Microsoft Excel</li>
-	          <li>Processed and analyzed Blitar City rice production data and developed ARIMA forecasting models to predict future production trends</li>
-	          <li>Applied K-Means Clustering to identify economic pattern, achieving a Davies-Bouldin Index (DBI) of 0.19499, indicating strong cluster quality</li>
-	        </ul>
-	      </div>
-
-	      <!-- Card 3 -->
-	      <div class="exp-card">
-	        <div class="exp-card-header">
-	          <div class="exp-card-left">
-	            <div class="exp-logo-wrapper">
-	              <img src="Experience\Provicom.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-	            </div>
-	            <div class="exp-title-block">
-	              <h3 class="exp-role">Laboratorium Assistant</h3>
-	              <p class="exp-org">Programming and Visual Computing Laboratory</p>
-	            </div>
-	          </div>
-	          <span class="exp-date">Sep 2024 - Jun 2025</span>
-	        </div>
-	        <div class="exp-divider-card"></div>
-	        <ul class="exp-bullets">
-	          <li>Assisted Algorithm and Programming courses for  30+ undergraduate students</li>
-	          <li>Delivered explanations for 15+ modules on algorithms and programming courses</li>
-	          <li>Assessed and evaluated the performance of 30+ students</li>
-	        </ul>
-	      </div>
-
-	      <!-- Card 4 -->
-	      <div class="exp-card">
-	        <div class="exp-card-header">
-	          <div class="exp-card-left">
-	            <div class="exp-logo-wrapper">
-	              <!-- Ganti dengan logo perusahaan -->
-	              <img src="Experience\ITS.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-	            </div>
-	            <div class="exp-title-block">
-	              <h3 class="exp-role">Journalist</h3>
-	              <p class="exp-org">ITS Online - ITS Media Center</p>
-	            </div>
-	          </div>
-	          <span class="exp-date">Nov 2022 - now</span>
-	        </div>
-	        <div class="exp-divider-card"></div>
-	        <ul class="exp-bullets">
-	        	<li>Produced 93+ news articles through comprehensive coverage and writing of institutional events</li>
-	        	<li>Edited and Refined 68+ news articles, ensuring clarity, accuracy, and adherence to edtiorial standards</li>
-	        	<li>Reached 256.000+ audience views through published content</li>
-	        </ul>
-	      </div>
-
-	    </div><!-- /panel-work -->
-
-	    <!-- ========================= -->
-		<!-- PANEL: ORGANIZATIONAL     -->
-		<!-- ========================= -->
-		
-
-		<div id="panel-organizational" class="exp-panel">
-
-		  <!-- ORG CARD 1: Laboratorium (single role, no timeline needed) -->
-		  <div class="exp-card">
-		    <div class="exp-card-header">
-		      <div class="exp-card-left">
-		        <div class="exp-logo-wrapper">
-		          <img src="Experience\ITSOnline.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-		        </div>
-		        <div class="exp-title-block">
-		          <h3 class="exp-role">ITS Online - ITS Media Center</h3>
-		          <p class="exp-org">Public Relations ITS</p>
-		        </div>
-		      </div>
-		      <span class="exp-date">Nov 2022 - now</span>
-		    </div>
-		    <div class="exp-divider-card"></div>
-
-		    <!-- TIMELINE POSISI -->
-		    <div class="org-timeline">
-
-		      <!-- Posisi 1 (terbaru) -->
-		      <div class="org-timeline-item">
-		        <div class="org-timeline-dot"></div>
-		        <div class="org-timeline-line"></div>
-		        <div class="org-timeline-content">
-		          <div class="org-timeline-header">
-		            <span class="org-timeline-role">Managing Editor (Vice Head)</span>
-		            <span class="org-timeline-period">Feb 2025 - Feb 2026</span>
-		          </div>
-		          <ul class="exp-bullets org-bullets">
-		            <li>Initiated and led 32+ weekly editorial strategy meetings to drive content planning and team alignment</li>
-		            <li>Coordinated the execution of 16+ editorial programs and newsroom agendas</li>
-		            <li>Developed and delivered 4 quarterly performance reports for 25 reporters</li>
-		          </ul>
-		        </div>
-		      </div>
-
-		      <!-- Posisi 2 (sebelumnya) -->
-		      <div class="org-timeline-item">
-		        <div class="org-timeline-dot"></div>
-		        <div class="org-timeline-line"></div>
-		        <div class="org-timeline-content">
-		          <div class="org-timeline-header">
-		            <span class="org-timeline-role">Secretary & Treasurer</span>
-		            <span class="org-timeline-period">Nov 2023 - Feb 2025</span>
-		          </div>
-		          <ul class="exp-bullets org-bullets">
-		            <li>Managed and supervised editorial financial administration over 16-month period</li>
-		            <li>Prepared and distributed monthly financial reports for 35 editorial team members</li>
-		            <li>Administered official correspondence and document management, including drafting and archiving administrative records</li>
-		          </ul>
-		        </div>
-		      </div>
-
-		    </div>
-		  </div>
-
-		  <!-- ORG CARD 2: ITS News / Komunikasi (multi-role dengan timeline) -->
-		  <div class="exp-card">
-		    <div class="exp-card-header">
-		      <div class="exp-card-left">
-		        <div class="exp-logo-wrapper">
-		          <img src="Experience\BIMITS.png"
-	                   alt="Logo Instansi"
-	                   class="exp-logo" />
-		        </div>
-		        <div class="exp-title-block">
-		          <h3 class="exp-role">Bidikmisi dan KIP-K ITS (BIMITS)</h3>
-		          <p class="exp-org">Institut Teknologi Sepuluh Nopember (ITS)</p>
-		        </div>
-		      </div>
-		      <span class="exp-date">Feb 2023 - Dec 2024</span>
-		    </div>
-		    <div class="exp-divider-card"></div>
-
-		    <!-- TIMELINE POSISI -->
-		    <div class="org-timeline">
-
-		      <!-- Posisi 1 (terbaru) -->
-		      <div class="org-timeline-item">
-		        <div class="org-timeline-dot"></div>
-		        <div class="org-timeline-line"></div>
-		        <div class="org-timeline-content">
-		          <div class="org-timeline-header">
-		            <span class="org-timeline-role">Head of Media and Information Department</span>
-		            <span class="org-timeline-period">Jan 2024 - Dec 2024</span>
-		          </div>
-		          <ul class="exp-bullets org-bullets">
-		            <li>Led and supervised a team of 13 in developing and strengthening organizational branding initiatives</li>
-		            <li>Formulated long-term content planning strategies to ensure consistent and impactful communication</li>
-		            <li>Ensured quality and consistency of publications across official organizational media channels</li>
-		          </ul>
-		        </div>
-		      </div>
-
-		      <!-- Posisi 2 (sebelumnya) -->
-		      <div class="org-timeline-item">
-		        <div class="org-timeline-dot"></div>
-		        <!-- Baris terakhir tidak perlu garis — tambahkan class "last" -->
-		        <div class="org-timeline-line last"></div>
-		        <div class="org-timeline-content">
-		          <div class="org-timeline-header">
-		            <span class="org-timeline-role">Staff of Media and Information Department</span>
-		            <span class="org-timeline-period">Feb 2023 – Dec 2023</span>
-		          </div>
-		          <ul class="exp-bullets org-bullets">
-		            <li>Developed content briefs as strategic guidelines for visual design production</li>
-		            <li>Collaborated with the design team to ensure alignment and coherence of visual concepts</li>
-		            <li>Produced graphic design assets tailored to stakeholder needs and requirements</li>
-		          </ul>
-		        </div>
-		      </div>
-
-		    </div>
-		  </div>
-
-		</div><!-- /panel-organizational -->
-
-	</section>
-
-	<!-- ===== CERTIFICATIONS SECTION ===== -->
-	<!-- Letakkan tepat setelah closing </section> dari Experience section -->
-
-	<section id="certifications" class="cert-section">
-	  <div class="cert-container">
-
-	    <p class="cert-label">What I've Earned</p>
-	    <h2 class="cert-heading">My <span class="font-italic-yellow">Certifications</span></h2>
-	    <div class="cert-divider"></div>
-
-	    <div class="cert-grid">
-
-	      <!-- Card 1 — ganti href dengan link sertifikat asli -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Python for Data Science and Machine Learning Certificate</h3>
-	        <p class="cert-issuer">Udemy Course</p>
-	        <p class="cert-desc">Covers data analysis, preprocessing, and the implementation of 10+ machine learning models, including basic NLP and neural networks.</p>
-	        <a href="https://drive.google.com/file/d/1jHKG6CPCwnXoixOk9ByFYqIXXsRkyKG9/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 2 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Microsoft Excel Specialist</h3>
-	        <p class="cert-issuer">KarirNex</p>
-	        <p class="cert-desc">Certification in Microsoft Excel Fundamentals Bootcamp, covering essential Excel skills including data management, formulas and functions, pivot tables, and basic VBA macros.</p>
-	        <a href="https://drive.google.com/file/d/1shOXk1CHTj7quQ5AhxKgA6EbQdnoBGrz/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 3 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Bootcamp Data Analyst</h3>
-	        <p class="cert-issuer">KarirNex</p>
-	        <p class="cert-desc">Certification in Data Analytics Fundamentals, covering Excel, SQL, Python, Google BigQuery, Google Colab, systematic data analysis, data collection and cleaning, data processing, and dashboard development using Google Looker Studio.</p>
-	        <a href="https://drive.google.com/file/d/1ewG0-w8wdtAEf3nhBNaTcPbXQRGOg40I/view?usp=sharing" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 4 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Understanding Data</h3>
-	        <p class="cert-issuer">MySkill</p>
-	        <p class="cert-desc">Certification focused on fundamental data concepts, including data understanding, interpretation, and the application of data to support analytical decision-making.</p>
-	        <a href="https://drive.google.com/file/d/1LSRbgHqKZ2CqjJ74wu2t-Q9GLsRtW1V-/view?usp=sharing" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 5 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">On the Job Training Reporter</h3>
-	        <p class="cert-issuer">ITS Online</p>
-	        <p class="cert-desc">Professional certification in foundational journalism, covering photography, news writing, and official event coverage.</p>
-	        <a href="https://drive.google.com/file/d/1tCww2wTEFnV45y72wVkYhbbnJOTtFEeg/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 6 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Basic Media Schooling Certificate</h3>
-	        <p class="cert-issuer">HIMATIKA ITS</p>
-	        <p class="cert-desc">Certification focused on foundational training in media and digital communication including design principles, copywriting, and website development.</p>
-	        <a href="https://drive.google.com/file/d/1HYxGLvwY37GBrHdoCsS0tuoI5pCRJ4nT/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 7 -->
-	      <div class="cert-card">
-	        <h3 class="cert-name">Advance Media Schooling Certificate</h3>
-	        <p class="cert-issuer">FSAD ITS</p>
-	        <p class="cert-desc">Certification focused on advance training in media and digital communication including design principles, copywriting, and website development.</p>
-	        <a href="https://drive.google.com/file/d/1qlfYM3VXvcYztv9ypv9gn6uhkSvn2ndP/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate ↗</a>
-	      </div>
-
-	      <!-- Card 6 -->
-	      <!-- <div class="cert-card">
-	        <h3 class="cert-name">SQL for Data Science</h3>
-	        <p class="cert-issuer">University of California, Davis</p>
-	        <p class="cert-desc">Foundational to advanced SQL querying, filtering, joining, and aggregating relational databases for analytical purposes.</p>
-	        <a href="#" class="cert-btn">View Certificate ↗</a>
-	      </div> -->
-
-	      <!-- Tambah card baru dengan menyalin template di bawah ini:
-	      <div class="cert-card">
-	        <h3 class="cert-name">Nama Sertifikasi</h3>
-	        <p class="cert-issuer">Nama Lembaga</p>
-	        <p class="cert-desc">Deskripsi singkat sertifikasi.</p>
-	        <a href="LINK_SERTIFIKAT" class="cert-btn">View Certificate ↗</a>
-	      </div>
-	      -->
-
-	    </div>
-	  </div>
-	</section>
-
-	<!-- ===== MY BLOGS SECTION ===== -->
-	<!-- Letakkan setelah closing </section> dari Certifications section -->
-
-	<section id="blogs" class="blogs-section">
-	  <div class="blogs-container">
-
-	    <!-- Header -->
-	    <div class="blogs-header">
-	      <div>
-	        <p class="blogs-label">What I've Written</p>
-	        <h2 class="blogs-heading">My <span class="blogs-heading-italic">Blogs</span></h2>
-	        <div class="blogs-divider"></div>
-	      </div>
-	      <div class="blogs-nav">
-	        <button class="blog-nav-btn" id="prevBtn" onclick="scrollBlogs(-1)" aria-label="Previous">&#8592;</button>
-	        <button class="blog-nav-btn" id="nextBtn" onclick="scrollBlogs(1)" aria-label="Next">&#8594;</button>
-	      </div>
-	    </div>
-
-	    <!-- Track -->
-	    <div class="blogs-track-wrapper">
-	      <div class="blogs-track" id="blogsTrack">
-
-	        <!-- CARD 1 — Ganti href dan konten dengan tulisan asli kamu -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">ITS News</span>
-	          <h3 class="blog-title">Ungguli Kampus Top Dunia, Barunastra ITS Kembali Berjaya di Amerika</h3>
-	          <p class="blog-role">Reporter</p>
-	          <p class="blog-desc">Tim Barunastra ITS berhasil menjuarai International Roboboat Competition (IRC) 2024 di Florida, AS.</p>
-	          <a href="https://www.its.ac.id/news/ungguli-kampus-top-dunia-barunastra-its-kembali-berjaya-di-amerika/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 2 -->
-	        <div class="blog-card yellow">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">Medium</span>
-	          <h3 class="blog-title">Dilema Tanah Rantau atau Kampung Halaman?</h3>
-	          <p class="blog-role">Writer</p>
-	          <p class="blog-desc">Bekerja di kota kelahiran, dengan kesempatan terbatas, atau merantau, jauh dari orang tua?</p>
-	          <a href="https://medium.com/@mfebkhamim/dilema-tanah-rantau-atau-kampung-halaman-4bfd9d676ac8" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 3 -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">ITS News</span>
-	          <h3 class="blog-title">Komitmen ITS Cetak Lulusan Unggul lewat Program Joint Degree</h3>
-	          <p class="blog-role">Reporter</p>
-	          <p class="blog-desc">ITS merancang program joint degree untuk mencetak lulusan unggul.</p>
-	          <a href="https://www.its.ac.id/news/komitmen-its-cetak-lulusan-unggul-lewat-program-joint-degree/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 4 -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">Opini</span>
-	          <h3 class="blog-title">Politik Mercusuar, Gagasan Revolusioner Sang Proklamator</h3>
-	          <p class="blog-role">Reporter</p>
-	          <p class="blog-desc">Politik Mercusuar yang digagas Ir. Soekarno</p>
-	          <a href="https://www.its.ac.id/news/politik-mercusuar-gagasan-revolusioner-sang-proklamator/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 5 -->
-	        <div class="blog-card yellow">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">Medium</span>
-	          <h3 class="blog-title">Ant Colony Optimization : Perilaku Semut Menemukan Jalur Terpendek</h3>
-	          <p class="blog-role">Writer</p>
-	          <p class="blog-desc">Ant Colony optimization adalah algoritma metaheuristik yang terinspirasi dari kemampuan koloni semut dalam menemukan jarak terdekat antara letak sarang dengan lokasi makanannya.</p>
-	          <a href="https://medium.com/@mfebkhamim/ant-colony-optimization-perilaku-semut-menemukan-jalur-terpendek-9023c840f403" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 6 -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">ITS News</span>
-	          <h3 class="blog-title">Manfaatkan AI, Doktor ITS Kembangkan Metode Pengenalan Aktivitas Manusia</h3>
-	          <p class="blog-role">Reporter</p>
-	          <p class="blog-desc">Doktor lulusan ITS Dr Ir Endang Sri Rahayu MKom meneliti Human Motion Analysis berbasis AI</p>
-	          <a href="https://www.its.ac.id/news/politik-mercusuar-gagasan-revolusioner-sang-proklamator/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 7 -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">ITS News</span>
-	          <h3 class="blog-title">ITS Terima Hibah Bus dari PT SPS sebagai Upaya Perkuat Kemitraan Riset</h3>
-	          <p class="blog-role">Redaktur</p>
-	          <p class="blog-desc">ITS menerima hibah unit bus dari PT Sun Paper Source (SPS) sebagai wujud dukungan industri terhadap dunia pendidikan.</p>
-	          <a href="https://www.its.ac.id/news/its-terima-hibah-bus-dari-pt-sps-sebagai-upaya-perkuat-kemitraan-riset/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 8 -->
-	        <div class="blog-card yellow">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">Medium</span>
-	          <h3 class="blog-title">Kereta yang Tak Menunggu</h3>
-	          <p class="blog-role">Writer</p>
-	          <p class="blog-desc">Perjalanan di kereta api merupakan perumpamaan yang tepat untuk kehidupan yang kini tengah dijalani.</p>
-	          <a href="https://medium.com/@mfebkhamim/kereta-yang-tak-menunggu-473bf0d27d3b" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	        <!-- CARD 9 -->
-	        <div class="blog-card blue">
-	          <div class="card-deco"></div>
-	          <span class="blog-source-tag">ITS News</span>
-	          <h3 class="blog-title">Sinergi dengan STIP Jakarta dan BMKG, ITS Luncurkan Program Doktoral</h3>
-	          <p class="blog-role">Redaktur</p>
-	          <p class="blog-desc">ITS bersinergi dengan Sekolah Tinggi Ilmu Pelayaran (STIP) Jakarta dan Badan Meteorologi, Klimatologi, dan Geofisika (BMKG).</p>
-	          <a href="https://www.its.ac.id/news/sinergi-dengan-stip-jakarta-dan-bmkg-its-luncurkan-program-doktoral/" target="_blank" class="blog-btn">Read More ↗</a>
-	        </div>
-
-	      </div><!-- /blogs-track -->
-	    </div><!-- /blogs-track-wrapper -->
-
-	    <!-- Dot Indicators -->
-	    <div class="blogs-dots" id="blogsDots"></div>
-
-	  </div>
-	</section>
-
-	<!-- ===== MY PROJECTS SECTION ===== -->
-	<section id="projects" class="projects-section">
-	  <div class="projects-container">
-	 
-	    <p class="projects-label">What I've Built</p>
-	    <h2 class="projects-heading">My <span class="font-italic-yellow">Projects</span></h2>
-	    <div class="projects-divider"></div>
-	 
-	    <div class="projects-grid">
-	 
-	      <!-- PROJECT CARD 1 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Machine Learning</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Clustering Algorithm for Grouping Cities based on the Smart City Index</h3>
-	          <p class="project-role">Member</p>
-	          <p class="project-desc">A Comparative Analysis of K-Means, Hierarchical Clustering, and Gaussian Mixture Models for Clustering Cities Using 8 Smart City Indicators</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Python</span>
-	            <span class="project-tag">Scikit-learn</span>
-	            <span class="project-tag">Pandas</span>
-	            <span class="project-tag">NumPy</span>
-	            <span class="project-tag">Matplotlib</span>
-	            <span class="project-tag">LaTeX</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="https://github.com/mfebkhamim/SmartCity-Clustering/tree/main" target="_blank" class="project-link">⌥ View on GitHub</a>
-	          </div>
-	        </div>
-	      </div>
-
-	      <!-- PROJECT CARD 2 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Database</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Perpustakaan LiterAsik</h3>
-	          <p class="project-role">Database Designer</p>
-	          <p class="project-desc">Designed the CDM, LDM, and PDM, implemented the resulting database structure, and created user interface designs in Figma while collaborating with the development team to build a functional and user-friendly library management system.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Database Design</span>
-	            <span class="project-tag">Entity Relationship Diagram</span>
-	            <span class="project-tag">Figma</span>
-	            <span class="project-tag">Team Collaboration</span>
-	            <span class="project-tag">Communication Skill</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="https://literasik.hafmul.site/login" target="_blank" class="project-link live">↗ View Website</a>
-	            <a href="https://github.com/mfebkhamim/sistem-perpustakaan" target="_blank" class="project-link">⌥ View on GitHub</a>
-	          </div>
-	        </div>
-	      </div>
-	 
-	      <!-- PROJECT CARD 3 -->
-	      <!-- <div class="project-card">
-	        <div class="project-topic-bar">Data Science</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Chatter Classification — GPBL 2025</h3>
-	          <p class="project-role">ML Engineer</p>
-	          <p class="project-desc">This project applies XGBoost and other machine learning models to detect chatter in machining processes, aiming to improve classification accuracy through comparative evaluation.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Python</span>
-	            <span class="project-tag">TensorFlow</span>
-	            <span class="project-tag">NLTK</span>
-	            <span class="project-tag">XGBoost</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="#" class="project-link">⌥ View on GitHub</a> -->
-	            <!-- <a href="#" class="project-link live">↗ Live Site</a> -->
-	          <!-- </div>
-	        </div>
-	      </div> -->
-
-	      <!-- PROJECT CARD 3 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Business Dashboard</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Global e-Commerce Sales Dashboard</h3>
-	          <p class="project-role">BI Analyst</p>
-	          <p class="project-desc">This project aims to extract valuable insights from business data and visualize them in a clear and understandable manner.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Excel</span>
-	            <span class="project-tag">Power BI</span>
-	            <span class="project-tag">Business Intelligence</span>
-	            <span class="project-tag">DAX</span>
-	            <span class="project-tag">Data Analytics</span>
-	          </div>
-	          <div class="project-links">
-	            <!-- <a href="#" class="project-link">⌥ View on GitHub</a> -->
-	            <a href="https://app.powerbi.com/links/DxmiIc0ZPM?ctid=1d5169ac-c7cb-4275-9764-bf8c9c364a4c&pbi_source=linkShare" target="_blank" class="project-link live">↗ Live Site</a>
-	          </div>
-	        </div>
-	      </div>
-
-	      <!-- PROJECT CARD 4 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Metaheuristic Algorithm</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Ant Colony Optimization for Traveling Salesman Problem</h3>
-	          <p class="project-role">Research Engineer</p>
-	          <p class="project-desc">Optimization of the Traveling Salesman Problem (TSP) using the Ant Colony Optimization (ACO) algorithm with a case study of cities in East Java, Indonesia.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Optimization</span>
-	            <span class="project-tag">Ant Colony</span>
-	            <span class="project-tag">Data Processing</span>
-	            <span class="project-tag">TSP</span>
-	          </div>
-
-	          	<div class="project-links">
-	            	<a href="https://github.com/mfebkhamim/ant-colony-optimization" target="_blank" class="project-link">⌥ View on GitHub</a>
-	            	<a href="https://medium.com/@mfebkhamim/ant-colony-optimization-perilaku-semut-menemukan-jalur-terpendek-9023c840f403" target="_blank" class="project-link live">↗ View on Medium</a>
-	        	</div>
-	        </div>
-	      </div>
-
-	      <!-- PROJECT CARD 5 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Mathematical Modeling</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Mathematical Modeling of COVID-19 Cases in Ethiopia</h3>
-	          <p class="project-role">Member</p>
-	          <p class="project-desc">Modeling COVID-19 cases in Ethiopia using SEIR framework, followed by an analysis of the system’s equilibrium points to assess stability.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">LaTeX</span>
-	            <span class="project-tag">MATLAB</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="https://github.com/mfebkhamim/Mathematics-Modeling-Covid19" target="_blank" class="project-link">⌥ View on GitHub</a>
-	            <!-- <a href="#" class="project-link live">↗ Live Site</a> -->
-	          </div>
-	        </div>
-	      </div>
-
-	      <!-- PROJECT CARD 6 -->
-	      <div class="project-card">
-	        <div class="project-topic-bar">Magazine</div>
-	        <div class="project-body">
-	          <h3 class="project-title">ITS Point XIX</h3>
-	          <p class="project-role">Editorial Coordinator</p>
-	          <p class="project-desc">Coordinated magazine coverage activities, managed reporting workflows, and collaborated with writers and editors to produce informative and engaging content for ITS Point XIX.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Journalism</span>
-	            <span class="project-tag">News Editor</span>
-	            <span class="project-tag">Figma</span>
-	            <span class="project-tag">Team Management</span>
-	            <span class="project-tag">Leadership</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="http://its.id/m/MajalahITSPointXIX" target="_blank" class="project-link live">↗ View on Flip</a>
-	          </div>
-	        </div>
-	      </div>
-
-
-	      <!-- PROJECT CARD 3 -->
-	      <!-- <div class="project-card">
-	        <div class="project-topic-bar">Web Development</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Personal Portfolio Website</h3>
-	          <p class="project-role">Web Developer</p>
-	          <p class="project-desc">Fully responsive personal portfolio website built from scratch showcasing projects, experiences, certifications, and blog posts.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">HTML</span>
-	            <span class="project-tag">CSS</span>
-	            <span class="project-tag">JavaScript</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="#" class="project-link">⌥ View on GitHub</a>
-	            <a href="#" class="project-link live">↗ Live Site</a>
-	          </div>
-	        </div>
-	      </div> -->
-	 
-	      <!-- PROJECT CARD 5 -->
-	      <!-- <div class="project-card">
-	        <div class="project-topic-bar">Data Analysis</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Flood Risk Prediction using Satellite Data</h3>
-	          <p class="project-role">Data Scientist</p>
-	          <p class="project-desc">Collaborative research model leveraging satellite imagery and deep learning to predict flood zones in real-time across East Java regions.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Python</span>
-	            <span class="project-tag">PyTorch</span>
-	            <span class="project-tag">GIS</span>
-	            <span class="project-tag">NumPy</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="#" class="project-link">⌥ View on GitHub</a>
-	          </div>
-	        </div>
-	      </div> -->
-	 
-	      <!-- PROJECT CARD 6 -->
-	      <!-- <div class="project-card">
-	        <div class="project-topic-bar">Business Intelligence</div>
-	        <div class="project-body">
-	          <h3 class="project-title">Student Academic Performance Tracker</h3>
-	          <p class="project-role">Data Analyst & Developer</p>
-	          <p class="project-desc">A data-driven web tool to track and visualize academic performance metrics for mathematics students, supporting tutoring program optimization.</p>
-	          <div class="project-tags">
-	            <span class="project-tag">Python</span>
-	            <span class="project-tag">Streamlit</span>
-	            <span class="project-tag">Pandas</span>
-	            <span class="project-tag">Matplotlib</span>
-	          </div>
-	          <div class="project-links">
-	            <a href="#" class="project-link">⌥ View on GitHub</a>
-	            <a href="#" class="project-link live">↗ Live Site</a>
-	          </div>
-	        </div>
-	      </div> -->
-	 
-	    </div>
-	  </div>
-	</section>
-	 
-	<!-- ===== FOOTER ===== -->
-	<footer class="site-footer">
-	  <div class="footer-main">
-	 
-	    <!-- KOLOM 1: Identitas -->
-	    <div class="footer-brand">
-	      <h2 class="footer-name">Mohammad Febryan Khamim</h2>
-	      <p class="footer-tagline">
-	        Data Analyst &amp; AI Engineer passionate about uncovering patterns in data and building intelligent solutions that create real-world impact.
-	      </p>
-	      <div class="footer-socials">
-	        <!-- GitHub -->
-	        <a href="https://github.com/mfebkhamim" target="_blank" class="footer-social-box" title="GitHub">
-	          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a class="nav-logo" href="#hero">Mfkhamim.</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu" id="menu"><li class="nav-pill" aria-hidden="true"></li><li><a href="#hero">Home</a></li><li><a href="#about">About Me</a></li><li><a href="#experience">Experiences</a></li><li><a href="#blogs">Blogs</a></li><li><a href="#projects">Projects</a></li></ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-name">Mohammad Febryan <span>Khamim</span></h1>
+          <p class="hero-desc">I turn complex raw data into actionable insights through automated workflows and interactive dashboards. Focused on data analytics and system efficiency, I'm ready to create meaningful benefits for society!</p>
+          <ul class="tags">
+            <li class="tag navy">Data Analytics</li>
+            <li class="tag yellow">Dashboard Development</li>
+            <li class="tag green">Excel VBA Automation</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-resume" href="Assets/CV.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+              Download Resume
+            </a>
+            <a class="btn btn-works" href="#projects">
+              View my Works
+              <svg class="arrow" viewBox="0 0 44 16" aria-hidden="true"><path d="M1 8h40m-8-6 8 6-8 6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="Khamim.jpg" alt="Foto Mohammad Febryan Khamim">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="about">
+      <div class="container">
+        <p class="about-label">Get to Know:</p>
+        <h2 class="about-title"><em>About</em> Me</h2>
+        <div class="about-text">
+          <p>I’m a <strong>Mathematics Graduate</strong> of <b>Institut Teknologi Sepuluh Nopember (ITS)</b>, graduating <b>Magna Cum Laude</b> with a <strong>GPA</strong> of <strong>3.77</strong> / 4.0, navigating the intersection of data, logic, and real-world impact.</p>
+          <p>Proficient in <strong>analyzing data</strong> using <b>Excel</b> and <b>Python</b>, building <strong>automation systems</strong> to streamline <strong>data processing</strong>, extracting <strong>actionable insights</strong>, and presenting them through interactive dashboards in <b>Excel</b> and <b>Power BI</b> to communicate clarity and purpose.</p>
+          <p>Beyond analysis, I focus on developing <strong><b>Excel</b>-based automation</strong> systems that cut down manual work, minimize errors, and turn raw multi-source records into structured insights—paired with <strong>interactive dashboards</strong> in <b>Power BI</b> and <b>Excel</b> to support faster, better-informed decisions.</p>
+        </div>
+        <ul class="stats">
+          <li><span class="stat-num" data-value="3.77">3.77</span>GPA / 4.00</li>
+          <li><span class="stat-num" data-value="3" data-suffix="+">3+</span>VBA Automation Project</li>
+          <li><span class="stat-num" data-value="2">2</span>Professional Experiences</li>
+          <li><span class="stat-num" data-value="4" data-suffix="+">4+</span>Data Analytics Project</li>
+        </ul>
+      </div>
+    </section>
+
+    
+    <!-- Experiences -->
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="label">What I’ve Done:</p>
+        <h2 class="title">My <span>Experiences</span></h2>
+        <div class="tabs" role="tablist">
+          <button role="tab" id="tab-pro" data-tab="pro" aria-controls="panel-pro" aria-selected="true">Professional Experiences</button>
+          <button role="tab" id="tab-intl" data-tab="intl" aria-controls="panel-intl" aria-selected="false">International Exchange</button>
+          <button role="tab" id="tab-lead" data-tab="lead" aria-controls="panel-lead" aria-selected="false">Leadership Experiences</button>
+        </div>
+        <!-- Panel: pro -->
+        <div class="panel" id="panel-pro" role="tabpanel" aria-labelledby="tab-pro">
+          <article class="card">
+            <div class="ph"><img src="Assets/images/exp-pro-muamalat.jpg" alt="Bank Muamalat Indonesia"></div>
+            <div class="card-body">
+              <div class="card-head"><h3>Bank Muamalat Indonesia</h3><span class="date">Sep 2026 – now</span></div>
+              <p class="org">System Development and Data Analytics</p>
+              <ul>
+                <li>Analyzed branch and regional performance using key business indicators to identify trends and performance gaps.</li>
+                <li>Developed 4+ automated governance scoring systems to improve evaluation efficiency, consistency, and accuracy.</li>
+                <li>Transformed complex data into actionable insights and PowerPoint presentations to support management reviews and data-driven decision-making.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card">
+            <div class="ph"><img src="Assets/images/exp-pro-bps.jpg" alt="Badan Pusat Statistik (BPS)"></div>
+            <div class="card-body">
+              <div class="card-head"><h3>Badan Pusat Statistik (BPS)</h3><span class="date">Jan 2025 – Feb 2025</span></div>
+              <p class="org">Student Intern</p>
+              <ul>
+                <li>Collected agricultural productivity data through direct field surveys (Ubinan) for Statistics Indonesia (BPS).</li>
+                <li>Processed and analyzed Blitar City rice production data and developed ARIMA forecasting models to predict future production trends.</li>
+                <li>Applied K-Means Clustering to identify economic pattern, achieving a Davies-Bouldin Index (DBI) of 0.19499, indicating strong cluster quality.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <!-- Panel: intl -->
+        <div class="panel" id="panel-intl" role="tabpanel" aria-labelledby="tab-intl" hidden>
+          <article class="card">
+            <div class="ph"><img src="Assets/images/exp-pro-sit.jpg" alt="Shibaura Institute of Technology (SIT), Tokyo"></div>
+            <div class="card-body">
+              <div class="card-head"><h3>Shibaura Institute of Technology (SIT), Tokyo</h3><span class="date">Sep 2025</span></div>
+              <p class="org">Student Exchange</p>
+              <ul>
+                <li>Developed a data science project to analyze the chattering phenomenon during metal cutting using image data and labeled time-series machining datasets.</li>
+                <li>Collaborated in an international team of five students across three countries to define the project scope, select datasets, determine appropriate machine learning algorithms.</li>
+                <li>Performed comprehensive data preprocessing and feature engineering prior to building and tuning an XGBoost model, achieving up to 90% prediction accuracy.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <!-- Panel: lead -->
+        <div class="panel" id="panel-lead" role="tabpanel" aria-labelledby="tab-lead" hidden>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-head"><h3>ITS News and Magazine</h3></div>
+              <div class="position">
+                <div class="card-head role"><h4>Managing Editor (Vice Head)</h4><span class="date">Feb 2025 – Feb 2026</span></div>
+              <ul>
+                <li>Initiated and led 32+ weekly editorial strategy meetings to drive content planning and team alignment</li>
+                <li>Coordinated the execution of 16+ editorial programs and newsroom agendas</li>
+                <li>Developed and delivered 4 quarterly performance reports for 25 reporters</li>
+              </ul>
+              </div>
+              <div class="position">
+                <div class="card-head role"><h4>Secretary & Treasurer</h4><span class="date">Nov 2023 – Feb 2025</span></div>
+              <ul>
+                <li>Managed and supervised editorial financial administration over 16-month period</li>
+                <li>Prepared and distributed monthly financial reports for 35 editorial team members</li>
+                <li>Administered official correspondence and document management, including drafting and archiving administrative records</li>
+              </ul>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-head"><h3>Bidikmisi ITS</h3></div>
+              <div class="position">
+                <div class="card-head role"><h4>Head of Media and Information Department</h4><span class="date">Jan 2024 – Dec 2024</span></div>
+              <ul>
+                <li>Led and supervised a team of 13 in developing and strengthening organizational branding initiatives.</li>
+                <li>Formulated long-term content planning strategies to ensure consistent and impactful communication.</li>
+                <li>Ensured quality and consistency of publications across official organizational media channels.</li>
+              </ul>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-head"><h3>Ini Lho ITS! x Formabaya</h3></div>
+              <div class="position">
+                <div class="card-head role"><h4>Head of Equipment</h4><span class="date">Nov 2023 – Feb 2024</span></div>
+              <ul>
+                <li>Led and directed a 10-member staff team by delegating responsibilities, coordinating daily tasks, and monitoring execution.</li>
+                <li>Managed end-to-end venue preparation by overseeing layout planning, logistics coordination, and technical setup before launch.</li>
+                <li>Oversaw on-site security and safety by managing crowd flow, enforcing protocols, and mitigating potential risks.</li>
+              </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section certs">
+      <div class="container">
+        <p class="label">What I’ve Earned:</p>
+        <h2 class="title">My <span>Certifications</span></h2>
+        <div class="cert-grid">
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1jHKG6CPCwnXoixOk9ByFYqIXXsRkyKG9/view?usp=drive_link">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">Udemy Course</span></span>
+            <strong>Python for Data Science and Machine Learning Certificate</strong>
+            <span class="cert-desc" hidden>Covers data analysis, preprocessing, and the implementation of 10+ machine learning models, including basic NLP and neural networks.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1shOXk1CHTj7quQ5AhxKgA6EbQdnoBGrz/view?usp=drive_link">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">KarirNex</span></span>
+            <strong>Microsoft Excel Specialist</strong>
+            <span class="cert-desc" hidden>Certification in Microsoft Excel Fundamentals Bootcamp, covering essential Excel skills including data management, formulas and functions, pivot tables, and basic VBA macros.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1ewG0-w8wdtAEf3nhBNaTcPbXQRGOg40I/view?usp=sharing">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">KarirNex</span></span>
+            <strong>Bootcamp Data Analyst</strong>
+            <span class="cert-desc" hidden>Certification in Data Analytics Fundamentals, covering Excel, SQL, Python, Google BigQuery, Google Colab, systematic data analysis, data collection and cleaning, data processing, and dashboard development using Google Looker Studio.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1LSRbgHqKZ2CqjJ74wu2t-Q9GLsRtW1V-/view?usp=sharing">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">MySkill</span></span>
+            <strong>Understanding Data</strong>
+            <span class="cert-desc" hidden>Certification focused on fundamental data concepts, including data understanding, interpretation, and the application of data to support analytical decision-making.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1tCww2wTEFnV45y72wVkYhbbnJOTtFEeg/view?usp=drive_link">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">ITS Online</span></span>
+            <strong>On the Job Training Reporter</strong>
+            <span class="cert-desc" hidden>Professional certification in foundational journalism, covering photography, news writing, and official event coverage.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1HYxGLvwY37GBrHdoCsS0tuoI5pCRJ4nT/view?usp=drive_link">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">HIMATIKA ITS</span></span>
+            <strong>Basic Media Schooling Certificate</strong>
+            <span class="cert-desc" hidden>Certification focused on foundational training in media and digital communication including design principles, copywriting, and website development.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+          <!-- Ganti link sertifikat di data-url -->
+          <button type="button" class="cert" aria-haspopup="dialog" data-url="https://drive.google.com/file/d/1qlfYM3VXvcYztv9ypv9gn6uhkSvn2ndP/view?usp=drive_link">
+            <span class="cert-top"><span class="seal" aria-hidden="true">✓</span><span class="cert-issuer">FSAD ITS</span></span>
+            <strong>Advance Media Schooling Certificate</strong>
+            <span class="cert-desc" hidden>Certification focused on advance training in media and digital communication including design principles, copywriting, and website development.</span>
+            <span class="cert-more">View details →</span>
+          </button>
+        </div>
+      </div>
+      <dialog id="certDialog" aria-labelledby="certName">
+        <p class="chip" id="certIssuer"></p>
+        <h3 id="certName"></h3>
+        <p id="certDesc"></p>
+        <a id="certLink" href="#" target="_blank" rel="noopener noreferrer">View Certificate</a>
+        <form method="dialog"><button>Close</button></form>
+      </dialog>
+    </section>
+
+    <!-- Blogs -->
+    <section id="blogs" class="section dark">
+      <div class="container">
+        <p class="label">What I’ve Written:</p>
+        <h2 class="title">My <span>Blogs</span></h2>
+        <div class="blog-grid">
+          <div><div class="featured-head"><h3>Featured Article</h3><div class="slider-controls">
+              <button type="button" id="prevNews" aria-label="Previous article">←</button>
+              <button type="button" id="nextNews" aria-label="Next article">→</button>
+            </div></div><article class="preview" id="preview"></article></div>
+          <div class="others"><h3>Other <em>Articles</em></h3><!-- Tambah artikel: salin satu blok li -->
+            <ul id="articles">
+              <li>
+                <a href="https://www.its.ac.id/news/ungguli-kampus-top-dunia-barunastra-its-kembali-berjaya-di-amerika/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/barunastra_amerika.jpg" alt="Barunastra ITS di Amerika"></div>
+                  <span><strong>Ungguli Kampus Top Dunia, Barunastra ITS Kembali Berjaya di Amerika</strong><span class="chip">ITS News</span><span class="summary" hidden>Tim kapal robot Barunastra dari Institut Teknologi Sepuluh Nopember (ITS) kembali berhasil mengharumkan nama almamater dan bangsa Indonesia.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/stp/peneliti-its-bersama-bpbd-jatim-inovasikan-edukasi-kebencanaan-berbasis-vr/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/its_vr.jpg" alt="Mahasiswa ITS Menjelaskan Penggunaan VR"></div>
+                  <span><strong>Peneliti ITS bersama BPBD Jatim Inovasikan Edukasi Kebencanaan Berbasis VR</strong><span class="chip">ITS News</span><span class="summary" hidden>Bekerja sama dengan Badan Penanggulangan Bencana Daerah (BPBD) Jawa Timur (Jatim), Institut Teknologi Sepuluh Nopember (ITS) menginovasikan aplikasi RRekon VR.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://medium.com/@mfebkhamim/ant-colony-optimization-perilaku-semut-menemukan-jalur-terpendek-9023c840f403" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/ant_colony.jpg" alt="Ant Colony Optimization"></div>
+                  <span><strong>Ant Colony Optimization : Perilaku Semut Menemukan Jalur Terpendek</strong><span class="chip">Medium</span><span class="summary" hidden>Ant Colony optimization adalah algoritma metaheuristik yang terinspirasi dari kemampuan koloni semut dalam menemukan jarak terdekat antara letak sarang dengan lokasi makanannya.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/luncurkan-mobil-terbaru-tim-anargya-its-siap-ukir-prestasi-di-jepang/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/mobilanargyaits.jpg" alt="Mobil Anargya Formula EV Mark 4.0"></div>
+                  <span><strong>Luncurkan Mobil Terbaru, Tim Anargya ITS Siap Ukir Prestasi di Jepang</strong><span class="chip">ITS News</span><span class="summary" hidden>Siap mengukir prestasi di Jepang, tim riset kendaraan listrik, Anargya Institut Teknologi Sepuluh Nopember (ITS) meluncurkan mobil Anargya Formula EV Mark 4.0</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/manfaatkan-ai-doktor-its-kembangkan-metode-pengenalan-aktivitas-manusia/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/ai_aktivitas_manusia.jpg" alt="Riset AI untuk Human Motion Analysis"></div>
+                  <span><strong>Manfaatkan AI, Doktor ITS Kembangkan Metode Pengenalan Aktivitas Manusia</strong><span class="chip">ITS News</span><span class="summary" hidden>Doktor lulusan ITS Dr Ir Endang Sri Rahayu MKom meneliti Human Motion Analysis berbasis AI.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/tampil-gemilang-tim-sapuangin-its-sabet-juara-regional-championship-sem-2024/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/sapuanginjuara.jpg" alt="Tim Sapuangin ITS Juara Shell Eco Marathon"></div>
+                  <span><strong>Tampil Gemilang, Tim Sapuangin ITS Sabet Juara Regional Championship SEM 2024</strong><span class="chip">ITS News</span><span class="summary" hidden>Tim mobil hemat energi kebanggaan Institut Teknologi Sepuluh Nopember (ITS), Tim Sapuangin ITS berhasil meraih gelar juara pertama Regional Championship di Sirkuit Internasional Mandalika, Lombok.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/komitmen-its-cetak-lulusan-unggul-lewat-program-joint-degree/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/joint_degree_its.jpeg" alt="Joint Degree ITS"></div>
+                  <span><strong>Komitmen ITS Cetak Lulusan Unggul lewat Program Joint Degree</strong><span class="chip">ITS News</span><span class="summary" hidden>ITS merancang program joint degree untuk mencetak lulusan unggul.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/dosen-matematika-its-juarai-pioneers-4-0-hackathon-series-abu-dhabi/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/dosen_matematika_its_pioneers40.jpg" alt="Dosen Matematika ITS"></div>
+                  <span><strong>Dosen Matematika ITS Juarai Pioneers 4.0 Hackathon Series Abu Dhabi</strong><span class="chip">ITS News</span><span class="summary" hidden>Dosen Matematika ITS berhasil menduduki posisi pertama dalam kompetisi Pioneers 4.0 Hackathon Series, Abu Dhabi.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/its-terima-hibah-bus-dari-pt-sps-sebagai-upaya-perkuat-kemitraan-riset/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/its_sps_bus.jpg" alt="Hibah Bus PT SPS kepada ITS"></div>
+                  <span><strong>ITS Terima Hibah Bus dari PT SPS sebagai Upaya Perkuat Kemitraan Riset</strong><span class="chip">ITS News</span><span class="summary" hidden>Institut Teknologi Sepuluh Nopember (ITS) menerima hibah unit bus dari PT Sun Paper Source (SPS) sebagai wujud dukungan industri terhadap dunia pendidikan.</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/sinergi-dengan-stip-jakarta-dan-bmkg-its-luncurkan-program-doktoral/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/its_stip_bmkg.jpg" alt="Kerja Sama ITS dengan STIP dan BMKG"></div>
+                  <span><strong>Sinergi dengan STIP Jakarta dan BMKG, ITS Luncurkan Program Doktoral</strong><span class="chip">ITS News</span><span class="summary" hidden>Institut Teknologi Sepuluh Nopember (ITS) meluncurkan program doktoral di bidang kelautan, bersinergi dengan Sekolah Tinggi Ilmu Pelayaran (STIP) Jakarta dan Badan Meteorologi, Klimatologi, dan Geofisika (BMKG).</span></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.its.ac.id/news/politik-mercusuar-gagasan-revolusioner-sang-proklamator/" target="_blank" rel="noopener noreferrer">
+                  <div class="ph"><img src="Assets/images/berita/bung_karno.jpg" alt="Bung Karno Sang Proklamator"></div>
+                  <span><strong>Politik Mercusuar, Gagasan Revolusioner Sang Proklamator</strong><span class="chip">ITS News - Opini</span><span class="summary" hidden>Salah satu gagasan besar yang dibawa oleh Soekarno adalah kebijakan Politik Mercusuarnya.</span></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="label">What I’ve Built:</p>
+        <h2 class="title">My <span>Projects</span></h2>
+        <div class="cats" id="cats" aria-label="Project categories">
+          <button type="button" data-category="Data Analysis" aria-pressed="true">Data Analysis</button>
+          <button type="button" data-category="Machine Learning" aria-pressed="false">Machine Learning</button>
+          <button type="button" data-category="Database" aria-pressed="false">Database</button>
+          <button type="button" data-category="News and Magazine" aria-pressed="false">News and Magazine</button>
+        </div>
+        <div class="arrows"><button id="prev" aria-label="Sebelumnya">←</button><button id="next" aria-label="Berikutnya">→</button></div>
+        <!-- Tambah proyek: salin satu blok article -->
+        <div class="track" id="track">
+          <article class="project" data-category="Data Analysis">
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/dashboard_ecommerce.jpg" alt="Dashboard Global e-Commerce Sales Power BI"></div>
+              <a class="more" href="https://app.powerbi.com/links/DxmiIc0ZPM?ctid=1d5169ac-c7cb-4275-9764-bf8c9c364a4c&pbi_source=linkShare" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Global e-Commerce Sales Dashboard</h3>
+            <p>This project aims to extract valuable insights from business data and visualize them in a clear and understandable manner.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Excel</button>
+              <button type="button" aria-pressed="false">Power BI</button>
+              <button type="button" aria-pressed="false">Data Analytics</button>
+              <button type="button" aria-pressed="false">Business Intelligence</button>
+              <button type="button" aria-pressed="false">DAX</button>
+            </div>
+          </article>
+          <article class="project" data-category="Data Analysis">
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/salesperformance_customeranalysis.jpg" alt="Dashboard Sales Performance and Customer Analysis"></div>
+              <a class="more" href="https://github.com/mfebkhamim/sales-performance-and-customer-analytics" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Sales Performance and Customer Analysis Dashboard</h3>
+            <p>Automates the process of combining several Excel files and generating a sales dashboard with KPIs, PivotTables, charts, and customer/product analysis.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">VBA Automation</button>
+              <button type="button" aria-pressed="false">Data Processing</button>
+              <button type="button" aria-pressed="false">Data Analysis</button>
+              <button type="button" aria-pressed="false">Dashboard Development</button>
+            </div>
+          </article>
+
+          <article class="project" data-category="Data Analysis">
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/ecommercetrademarketing_dashboard.jpg" alt="E-Commerce Trade Marketing"></div>
+              <a class="more" href="https://github.com/mfebkhamim/e-comerce-marketing-performance" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>E-Commerce Trade Marketing Performance Dashboard</h3>
+            <p>Transforming raw digital marketing data into meaningful performance insights through data processing, KPI calculation, performance analysis, and dashboard development.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Microsoft Excel</button>
+              <button type="button" aria-pressed="false">Data Processing</button>
+              <button type="button" aria-pressed="false">Data Analysis</button>
+              <button type="button" aria-pressed="false">Dashboard Development</button>
+            </div>
+          </article>
+
+
+          <article class="project" data-category="Machine Learning" hidden>
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/tsp.jpg" alt="Traveling Salesman Problem"></div>
+              <a class="more" href="https://github.com/mfebkhamim/ant-colony-optimization" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Ant Colony Optimization for Traveling Salesman Problem</h3>
+            <p>Optimization of the Traveling Salesman Problem (TSP) using the Ant Colony Optimization (ACO) algorithm with a case study of cities in East Java, Indonesia.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Ant Colony</button>
+              <button type="button" aria-pressed="false">Data Processing</button>
+              <button type="button" aria-pressed="false">Optimization</button>
+              <button type="button" aria-pressed="false">Traveling Salesman Problem</button>
+            </div>
+            <a class="extra" href="https://medium.com/@mfebkhamim/ant-colony-optimization-perilaku-semut-menemukan-jalur-terpendek-9023c840f403" target="_blank" rel="noopener noreferrer">Read on Medium ↗</a>
+          </article>
+          <article class="project" data-category="Machine Learning" hidden>
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/smartcity_clustering.jpg" alt="Smart City Clustering"></div>
+              <a class="more" href="https://github.com/mfebkhamim/SmartCity-Clustering/tree/main" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Clustering Algorithm for Grouping Cities based on the Smart City Index</h3>
+            <p>A Comparative Analysis of K-Means, Hierarchical Clustering, and Gaussian Mixture Models for Clustering Cities Using 8 Smart City Indicators</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Python</button>
+              <button type="button" aria-pressed="false">Scikit-learn</button>
+              <button type="button" aria-pressed="false">Pandas</button>
+            </div>
+          </article>
+
+          <article class="project" data-category="Machine Learning" hidden>
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/bps_clustering.jpg" alt="K-Means Clustering BPS Kota Blitar"></div>
+              <a class="more" href="https://github.com/mfebkhamim/commodity-clustering" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Commodity Clustering Based on Economic Expenditure Disparities (BPS Blitar)</h3>
+            <p>K-Means clustering of 20 expenditure categories from Statistik Kesejahteraan Rakyat Kota Blitar 2024 using Selisih and Palma Ratio features, optimal k = 2 (Silhouette Score 0.81, DBI 0.19499) in Python.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Python</button>
+              <button type="button" aria-pressed="false">K-Means</button>
+              <button type="button" aria-pressed="false">Google Sheets</button>
+            </div>
+          </article>
+
+
+          <article class="project" data-category="Database" hidden>
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/sistem_perpustakaan.jpg" alt="Sistem Perpustakaan"></div>
+              <a class="more" href="https://literasik.hafmul.site/login" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>Perpustakaan LiterAsik</h3>
+            <p>Designed the CDM, LDM, and PDM, implemented the resulting database structure, and created user interface designs in Figma while collaborating with the development team to build a functional and user-friendly library management system.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Database Design</button>
+              <button type="button" aria-pressed="false">Figma</button>
+              <button type="button" aria-pressed="false">Team Collaboration</button>
+            </div>
+            <a class="extra" href="https://github.com/mfebkhamim/sistem-perpustakaan" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </article>
+          <article class="project" data-category="News and Magazine" hidden>
+            <div class="shot">
+              <div class="ph"><img src="Assets/images/portofolio/itspointxix.jpg" alt="Majalah ITS Point XIX"></div>
+              <a class="more" href="http://its.id/m/MajalahITSPointXIX" target="_blank" rel="noopener noreferrer">For More … →</a>
+            </div>
+            <h3>ITS Point XIX</h3>
+            <p>Coordinated magazine coverage activities, managed reporting workflows, and collaborated with writers and editors to produce informative and engaging content for ITS Point XIX.</p>
+            <div class="pills">
+              <button type="button" aria-pressed="true">Journalism</button>
+              <button type="button" aria-pressed="false">News Editor</button>
+              <button type="button" aria-pressed="false">Figma</button>
+              <button type="button" aria-pressed="false">Team Management</button>
+              <button type="button" aria-pressed="false">Leadership</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer dan kontak -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Mohammad Febryan Khamim</p>
+        <p class="footer-about">I uncover hidden patterns from raw data and transform them into meaningful insights.</p>
+        <div class="socials"><a href="https://github.com/mfebkhamim" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
 	            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-	          </svg>
-	        </a>
-	        <!-- LinkedIn -->
-	        <a href="https://www.linkedin.com/in/mohammad-febryan-khamim" target="_blank" class="footer-social-box" title="LinkedIn">
-	          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+	          </svg></a><a href="https://www.linkedin.com/in/mohammad-febryan-khamim" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
 	            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-	          </svg>
-	        </a>
-	        <!-- Email -->
-	        <a href="mailto:mfebkhamim@gmail.com" class="footer-social-box" title="Email">
-	          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+	          </svg></a><a href="mailto:mfebkhamim@gmail.com"  aria-label="Email" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 	            <rect x="2" y="4" width="20" height="16" rx="2"/>
 	            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-	          </svg>
-	        </a>
-	      </div>
-	    </div>
-	 
-	    <!-- KOLOM 2: Navigation -->
-	    <div class="footer-nav">
-	      <p class="footer-nav-title">Navigation</p>
-	      <ul class="footer-nav-links">
-	        <li><a href="#hero">Home</a></li>
-	        <li><a href="#about">About</a></li>
-	        <li><a href="#skills">Skills</a></li>
-	        <li><a href="#experience">Experience</a></li>
-	        <li><a href="#certifications">Certifications</a></li>
-	        <li><a href="#blogs">Blogs</a></li>
-	        <li><a href="#projects">Projects</a></li>
-	      </ul>
-	    </div>
-	 
-	    <!-- KOLOM 3: Contact -->
-	    <div class="footer-contact">
-	      <p class="footer-contact-title">Contact</p>
-	      <ul class="footer-contact-links">
-	        <li>
-	          <a href="https://github.com/mfebkhamim" target="_blank">
-	            <span class="contact-icon">
-	              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-	                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-	              </svg>
-	            </span>
-	            github.com/mfebkhamim
-	          </a>
-	        </li>
-	        <li>
-	          <a href="https://www.linkedin.com/in/mohammad-febryan-khamim" target="_blank">
-	            <span class="contact-icon">
-	              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-	                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-	              </svg>
-	            </span>
-	            linkedin.com/in/mohammad-febryan-khamim
-	          </a>
-	        </li>
-	        <li>
-	          <a href="mailto:mfebkhamim@gmail.com">
-	            <span class="contact-icon">
-	              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-	                <rect x="2" y="4" width="20" height="16" rx="2"/>
-	                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-	              </svg>
-	            </span>
-	            mfebkhamim@gmail.com
-	          </a>
-	        </li>
-	      </ul>
-	    </div>
-	 
-	  </div>
-	 
-	  <!-- Bottom bar -->
-	  <div class="footer-bottom">
-	    <p class="footer-copy">
-	      &copy; 2025 <span>Mohammad Febryan Khamim</span> &nbsp;·&nbsp; Made with <span>HTML, CSS &amp; JavaScript</span>
-	    </p>
-	  </div>
-	</footer>
-	
-	<script src="script.js"></script>
+	          </svg></a></div>
+      </div>
+      <nav aria-label="Footer"><h2>Navigation</h2><ul class="footer-nav"><li><a href="#hero">Home</a></li><li><a href="#about">About Me</a></li><li><a href="#experience">Experiences</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#blogs">Blogs</a></li><li><a href="#projects">Projects</a></li></ul></nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="https://github.com/mfebkhamim" target="_blank" rel="noopener noreferrer">github.com/mfebkhamim</a></li>
+          <li><a href="https://www.linkedin.com/in/mohammad-febryan-khamim" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohammad-febryan-khamim</a></li>
+          <li><a href="mailto:mfebkhamim@gmail.com" target="_blank" rel="noopener noreferrer">mfebkhamim@gmail.com</a></li>
+        </ul>
+        <button class="copy-mail" data-mail="mfebkhamim@gmail.com">Copy email</button>
+        <a class="resume" href="Assets/CV.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
+      </div>
+    </div>
+    <p class="container footer-bottom">© 2026 Mohammad Febryan Khamim</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
 </body>
 </html>
